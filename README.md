@@ -52,3 +52,4 @@ The goal of SilentByte is to create an all-in-one Windows optimization suite tha
 # 📌 Status
 
 🚧 Project currently under active development.
+<img width="1448" height="1086" alt="pcotpi" src="https://github.com/user-attachments/assets/08fe8fdf-c889-4c4a-a5d1-baa0bf44c3ff" />
